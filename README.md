@@ -50,7 +50,9 @@ Professional projects are documented through descriptions of my contributions an
 - Customer Consent Management
 - Brevo Double Opt-in Integration
 - Partner Commission Calculation
-- Diabolocom Call Logs Integration
+- ### Diabolocom Call Logs Integration with Odoo
+Implemented a call log import process from Diabolocom into Odoo using SFTP file transfers and Google Cloud Storage (GCS) bucket storage.
+**Technologies:** Odoo, Python, SFTP, Google Cloud Storage (GCS).
 - Customer Data Anonymization
 - Signassur Electronic Signature Integration
 - Callity CRM Integration
